@@ -36,6 +36,31 @@ pip install -r requirements.txt
    - outil : demandez par exemple « Donne-moi l'avis de Jean-Claude sur ce bug » ;
    - prompt : tapez `/mcp.jean-claude-convenant.mode_convenant`.
 
+## Utilisation sans clone (depuis GitHub, via uv)
+
+Avec [uv](https://docs.astral.sh/uv/) installé (`winget install astral-sh.uv` ou `pip install uv`), le serveur peut être lancé directement depuis le dépôt :
+
+```bash
+uvx --from git+https://github.com/aboudard/jean-claude-mcp jean-claude-mcp
+```
+
+### Claude Code
+
+```bash
+claude mcp add jean-claude-convenant -- uvx --from git+https://github.com/aboudard/jean-claude-mcp jean-claude-mcp
+```
+
+Puis `/mcp` pour vérifier l'état, et `/mcp__jean-claude-convenant__mode_convenant` pour activer le prompt.
+
+### Autres clients MCP (VS Code, Claude Desktop…)
+
+```json
+{
+  "command": "uvx",
+  "args": ["--from", "git+https://github.com/aboudard/jean-claude-mcp", "jean-claude-mcp"]
+}
+```
+
 ## Test rapide
 
 ```bash

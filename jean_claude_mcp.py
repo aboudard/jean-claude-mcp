@@ -94,5 +94,9 @@ def avis_de_jean_claude(contexte_code: str) -> str:
     return random.choice(PUNCHLINES[_categorie(contexte_code)])
 
 
-if __name__ == "__main__":
+def main() -> None:
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
