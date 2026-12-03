@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "jean-claude-convenant": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/jean_claude_mcp.py"]
+    }
+  }
+}
