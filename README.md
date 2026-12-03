@@ -52,6 +52,12 @@ claude mcp add jean-claude-convenant -- uvx --from git+https://github.com/abouda
 
 Puis `/mcp` pour vérifier l'état, et `/mcp__jean-claude-convenant__mode_convenant` pour activer le prompt.
 
+> Sur un poste Windows qui bloque les exécutables non signés (`Failed to spawn: jean-claude-mcp … Accès refusé`), remplacez la commande finale `jean-claude-mcp` par `python -m jean_claude_mcp` :
+>
+> ```bash
+> claude mcp add jean-claude-convenant -- uvx --from git+https://github.com/aboudard/jean-claude-mcp python -m jean_claude_mcp
+> ```
+
 ### Autres clients MCP (VS Code, Claude Desktop…)
 
 ```json
